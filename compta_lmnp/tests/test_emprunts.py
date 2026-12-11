@@ -983,7 +983,15 @@ def _etat(c, annee, tmp_path, nom):
     fec = export_fec.exporter(c, annee, str(tmp_path / f"{nom}.txt"))
     anos = [(a.niveau, a.code, a.message)
             for a in controles.controler(c, annee)]
-    return (repr(liasse.generer(c, annee)), open(fec, "rb").read(), anos)
+    L = liasse.generer(c, annee)
+    # L'heure de création de l'instantané de clôture dépend de l'horloge,
+    # pas des emprunts : deux dossiers construits de part et d'autre d'un
+    # changement de seconde la verraient différer, et le test échouait au
+    # hasard (CI du 11 décembre 2026). Tout le reste est comparé.
+    if isinstance(L.get("instantane"), dict):
+        L["instantane"] = {k: v for k, v in L["instantane"].items()
+                           if k != "cree_le"}
+    return (repr(L), open(fec, "rb").read(), anos)
 
 
 def _sans_tables_emprunt(chemin):
