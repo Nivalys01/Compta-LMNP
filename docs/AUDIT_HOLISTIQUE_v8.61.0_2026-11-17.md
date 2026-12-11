@@ -1207,7 +1207,7 @@ Chaque correctif est figé par un test de `compta_lmnp/tests/test_audit_holistiq
 
 | Constat | Statut | Ce qui a été fait |
 |---|---|---|
-| H-01 | **Corrigé**, sauf l'historique | Démonstration **construite** de toutes pièces et tenue par le logiciel (`outils_demo.py`), sans rien lire du dossier privé. Cibles de calage réelles déplacées dans `reference/tests_calage/` (privé) ; `test_passe_h` est passé sur des valeurs fictives. **Réécriture de l'historique git : non faite**, décision du titulaire (les forks conservent l'ancien historique). |
+| H-01 | Corrigé | Démonstration **construite** de toutes pièces et tenue par le logiciel (`outils_demo.py`), sans rien lire du dossier privé. Cibles de calage réelles déplacées dans `reference/tests_calage/` (privé) ; `test_passe_h` est passé sur des valeurs fictives. **11 décembre** : historique public réécrit, avec l'accord du titulaire. Le dépôt repart d'un commit unique à la 8.62.0 ; tags et releases v8.54.0 à v8.61.0 retirés. Restent hors de portée : les forks antérieurs, et l'ancien historique encore accessible sur GitHub par identifiant de commit et par la référence de la PR n° 1, tant que le support GitHub ne les a pas purgés. |
 | H-02 | Corrigé | Sorties bornées à l'exercice édité. **Instantané de clôture** : toute réédition d'un exercice clos le lit, et l'écart au recalcul est affiché sans être appliqué (classe A). |
 | H-03 | Corrigé | Accès unique `actifs.composants_detenus(au=…)`, utilisé par la reprise des amortissements antérieurs, `AMORT_CUMUL_FIN`, `DUREE_ALLONGEE` et les dotations. |
 | H-04 | Corrigé | Un excédent déjà déduit n'est plus repris par 108000. Nouvel avertissement `AMORT_EXCEDENT_DEDUIT`, sans remède en un clic. Le traitement fiscal reste la question Q-03. |

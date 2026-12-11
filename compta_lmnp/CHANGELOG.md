@@ -62,6 +62,19 @@ corrigée), `pip-audit` en CI (H-21) ; seuil micro-BIC 2026 (H-34) ; faux
 positifs du moteur (H-35) ; droits du locataire (H-37) ; lanceurs durcis
 (H-45) ; restes d'arrêt brutal nettoyés (H-41).
 
+**Historique du dépôt réécrit (11 décembre 2026, H-01).** Les versions
+publiées jusqu'à la 8.61.0 contenaient des données comptables réelles de
+l'auteur : quelques montants dans des tests de calage, et un jeu de
+démonstration dont les montants se déduisaient du dossier réel par un
+simple coefficient. Ces données ne présentent pas de sensibilité
+particulière, mais elles n'avaient pas leur place dans un dépôt public.
+L'historique public repart donc d'un commit unique, à la version 8.62.0 ;
+les tags et les releases v8.54.0 à v8.61.0, dont les paquets embarquaient
+l'ancienne démonstration, ont été retirés. Le code de ces versions n'est
+pas perdu : tout ce qu'il apportait figure dans la 8.62.0. Les forks
+antérieurs conservent l'ancien historique. Si vous en détenez un, merci de
+repartir de celui-ci.
+
 **Reprise du 10 décembre 2026 (restes de H-14, H-23, H-35).** Les huit
 `except` locaux du moteur de contrôles ne transforment plus une
 vérification impossible en « rien à signaler » : l'échec devient un
