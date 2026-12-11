@@ -1,0 +1,129 @@
+{
+  "01_cession_nouveaux_comptes": {
+    "resultat_fiscal_observe": 20000.0,
+    "attendu_hors_autres_operations": 0,
+    "agregats": {
+      "produits": 100000.0,
+      "loyers_acquis": 100000.0,
+      "produits_hors_loyers": 0,
+      "charges_hors_daa": 80000.0,
+      "charges_hors_plafond": 0,
+      "charges_afferentes": 80000.0,
+      "dotation": 0,
+      "resultat_comptable": 20000.0,
+      "produits_cession": 0,
+      "vnc_cession": 0,
+      "plafond_39c": 20000.0
+    }
+  },
+  "02_simulation_dotation_partielle": {
+    "simulation": 1800.0,
+    "dotation_finale_comptable": 1200.0,
+    "dotation_2033c": 600.0
+  },
+  "03_double_dotation_seuil": {
+    "deja_comptabilise": 1000,
+    "genere": 2000,
+    "total_observe": 3000.0,
+    "total_attendu": 2000,
+    "cloture_sans_forcer": true,
+    "controles": [
+      {
+        "code": "DOTATION_PLAN",
+        "niveau": "AVERTISSEMENT"
+      }
+    ]
+  },
+  "04_emprunt_ventilation_39c": {
+    "poids_avant": {
+      "1": 1000.0,
+      "2": 1000.0
+    },
+    "poids_apres": {
+      "1": 0.0,
+      "2": 1000.0
+    },
+    "report_global_inchange": 2000,
+    "repartition_avant": {
+      "1": 1000.0,
+      "2": 1000.0
+    },
+    "repartition_apres": {
+      "1": 0.0,
+      "2": 2000.0
+    },
+    "suivi_cloture_sans_forcer": [
+      {
+        "bien_id": 1,
+        "libelle": "A",
+        "stock_ouverture": 0.0,
+        "dotation_bien": 2000.0,
+        "report_bien": 0.0,
+        "utilisation_bien": 0.0,
+        "sortie_bien": 0.0,
+        "stock_cloture": 0.0
+      },
+      {
+        "bien_id": 2,
+        "libelle": "B",
+        "stock_ouverture": 0.0,
+        "dotation_bien": 2000.0,
+        "report_bien": 2000.0,
+        "utilisation_bien": 0.0,
+        "sortie_bien": 0.0,
+        "stock_cloture": 2000.0
+      }
+    ]
+  },
+  "05_deduction_charges_afferentes": {
+    "scenario": "1000 ALUR verse; 3000 travaux entretien finances par fonds anterieur, deduction extra-comptable",
+    "plafond_observe": 9000.0,
+    "plafond_attendu": 7000,
+    "resultat_observe": -2000.0,
+    "resultat_attendu": 0,
+    "report_observe": 500.0,
+    "report_attendu": 2500,
+    "resultat_si_charge_comptable_au_lieu_deduction": 0.0
+  },
+  "06_revision_duree": {
+    "cout": 12000,
+    "cumul_cinq_ans_sur_dix": 6000,
+    "nouvelle_duree_totale": 20,
+    "duree_residuelle": 15,
+    "dotation_observee": 0,
+    "dotation_prospective_attendue": 400,
+    "controles": [
+      {
+        "code": "AMORT_ANTERIEURS",
+        "niveau": "BLOQUANT"
+      },
+      {
+        "code": "DUREE_ALLONGEE",
+        "niveau": "AVERTISSEMENT"
+      }
+    ]
+  },
+  "07_cession_dotation_intermediaire": {
+    "dotation_totale_observee": 895.07,
+    "dotation_attendue": 595.07,
+    "vnc_observee": 11104.93,
+    "vnc_attendue": 11404.93,
+    "complement_genere": 595.07
+  },
+  "08_historique_duree_zero": {
+    "amort_avant": 1200.0,
+    "amort_apres": 0.0,
+    "amort_comptabilise_inchange": 1200
+  },
+  "09_simulation_apres_cession_compte_partage": {
+    "prevision_complement_observe": 0,
+    "complement_reel_cloture": 1200.0,
+    "complement_attendu_bien_B": 1200
+  },
+  "10_cession_mobilier": {
+    "prix_mobilier_seul": 1000,
+    "vnc": 0,
+    "resultat_fiscal_observe": 0.0,
+    "pv_court_terme_attendue": 1000
+  }
+}

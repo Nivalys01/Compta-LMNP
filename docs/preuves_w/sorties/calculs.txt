@@ -1,0 +1,12 @@
+fuzz_csv {"cas": 512, "exemples": {"accepte_valide": {"colonne": 5, "jeton": "1 234,56", "ligne_csv": 10}, "exception_InvalidOperation": {"colonne": 5, "jeton": "9 répété 1000 fois", "ligne_csv": 8}, "refus_avec_ligne": {"colonne": 5, "jeton": "05/07/21", "ligne_csv": 12}, "refus_sans_ligne": {"colonne": 1, "jeton": "2026-2-5", "ligne_csv": 2}}, "imports_partiels": [], "resultats": {"accepte_valide": 29, "exception_InvalidOperation": 4, "refus_avec_ligne": 477, "refus_sans_ligne": 2}}
+controles_partiels {"direct": {"c_emprunt_crd": [], "c_emprunt_interets": []}, "etat": "non_migree", "moteur": []}
+controles_partiels {"direct": {"c_emprunt_crd": [], "c_emprunt_interets": []}, "etat": "vide", "moteur": []}
+controles_partiels {"direct": {"c_emprunt_crd": [], "c_emprunt_interets": []}, "etat": "sans_lignes", "moteur": []}
+controles_partiels {"direct": {"c_emprunt_crd": "exception InvalidOperation", "c_emprunt_interets": "exception InvalidOperation"}, "etat": "taux_invalide", "moteur": [["CONTROLE_IMPOSSIBLE", "BLOQUANT"], ["CONTROLE_IMPOSSIBLE", "BLOQUANT"]]}
+centimes {"divergences": [], "parcourus": 1000000, "secondes": 1.5}
+calendrier_progression {"annee": 1900, "combinaisons": 738816}
+calendrier_progression {"annee": 1950, "combinaisons": 37679616}
+calendrier_progression {"annee": 2000, "combinaisons": 74620416}
+calendrier_progression {"annee": 2050, "combinaisons": 111561216}
+calendrier_progression {"annee": 2100, "combinaisons": 148502016}
+calendrier {"combinaisons": 148502016, "divergences": 0, "secondes": 201.62}

@@ -1,0 +1,3 @@
+{"exercice": 2023, "differences": [".aide_2042c.deficits_indisponibles [champ ajouté/retiré]", ".avertissements [champ ajouté/retiré]", ".reports.deficits_indisponibles [champ ajouté/retiré]"]}
+{"exercice": 2024, "differences": [".aide_2042c.deficits_indisponibles [champ ajouté/retiré]", ".avertissements [champ ajouté/retiré]", ".reports.deficits_indisponibles [champ ajouté/retiré]"]}
+{"exercice": 2025, "differences": [".aide_2042c.deficits_indisponibles [champ ajouté/retiré]", ".avertissements [champ ajouté/retiré]", ".reports.deficits_indisponibles [champ ajouté/retiré]"]}

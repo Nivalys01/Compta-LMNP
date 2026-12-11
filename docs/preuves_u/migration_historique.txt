@@ -1,0 +1,5 @@
+migration 8 11
+egalite 2025 [True, True, True]
+egalite 2026 [True, True, True]
+depot migree [True, True, True]
+depot neuve [True, True, True]

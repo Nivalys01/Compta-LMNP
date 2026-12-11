@@ -1,0 +1,8 @@
+........................................................................ [ 24%]
+........................................................................ [ 48%]
+........................................................................ [ 73%]
+......................................................................s. [ 97%]
+.sss..                                                                   [100%]
+=========================== short test summary info ============================
+SKIPPED [4] ../../../../../tmp/audit-u-src/compta_lmnp/tests/conftest.py:221: exige le dossier privé (reference/ + seed_exemple.sql) : les gardes de publication refusent de conclure sans empreintes — voir passe F, constats F-01 et F-03
+290 passed, 4 skipped in 2.30s

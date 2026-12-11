@@ -1,0 +1,22 @@
+{
+  "head": "1a375a09a30a6224cd56b20a2b917823726881c5",
+  "baseline_8531": "9b620aba8db4c8b2f865e030c52356fcb67f1ab3",
+  "sha256": {
+    "modules/fiscal.py": "362ce684340283e440e29725587fadd719ad2bc37691933d06c883a3857a7d37",
+    "modules/liasse.py": "636588452f80b386ff1174c6566170398210ef52d3c79f90b8b322b4544058bd",
+    "modules/liasse_pdf.py": "524d32c73c3c6e3b6179a208fd7495fd37ea164f6829ed52c9e3ac9ad62b3d42",
+    "modules/amortissement.py": "627f33fbccee706dcc0d997ba9c1dc186b591fcd36672cca9c537d584a87fee9",
+    "modules/controles.py": "7ddc0bf0747078bf905c5bb13a608d96a673bde4c0f0056c3bec13fcf9989d97",
+    "modules/operations.py": "282dfc639fb9a24b37ae020f69a0a8e452cadb225237f2fb29c2173b07446f2b",
+    "modules/gabarits.py": "6771e3e4860fe82b350b4d2713513e6369df31299740b98088369a8169661879",
+    "modules/parametres.py": "1c09c4e44364f2cc5d97ccea08bfd13a9d812fa57132c05b97028cc2779e4664",
+    "modules/emprunts.py": "586c5f28146b71c5ebba79cad3af124de05a3ae06e08ddc7fbb62a13c20d5363",
+    "modules/recurrentes.py": "e044ef99da1d0cf3f78607c1458adf945e21cc32069e75a1fa3b5bb0077b5546",
+    "modules/echeancier.py": "c26deb00ca82dff5cdeed92d82b218ef9c8a4ba5e52766bf70fcf323683e46ec",
+    "modules/depots.py": "93db582eb4da899a56be8fb6dc1b0a615a335c5f6e6f39bdd071e9787770575c",
+    "modules/perennite.py": "b6f199b2a220d2edcbf0113bb19ccb630d24694790f80b228fbbbf7f86ccaa9f",
+    "modules/veille_fiscale.py": "c1b31d8d31bafd292ea4dcbb2fb9e3e99dee807eb3700696422c08bb117ae060",
+    "tests/test_or_liasses_reelles.py": "dea13314730e1f0bf0b34995b03333d58bebaee5ac3814ffb48343ab925a94fb"
+  },
+  "test_or_identique_a_HEAD": true
+}

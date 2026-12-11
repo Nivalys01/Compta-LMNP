@@ -1,0 +1,31 @@
+# Environnement de DÉVELOPPEMENT — versions ÉPINGLÉES.
+#
+# Un linter non épinglé transforme une release de l'outil en CI rouge : le
+# jeu de règles par défaut de ruff s'est élargi entre deux versions et le
+# projet est passé de « propre » à 234 erreurs sans qu'une ligne de code
+# ait changé. Le jeu de règles est par ailleurs déclaré dans pyproject.toml.
+#
+# Installer l'ensemble :  pip install -r requirements-dev.txt
+pytest==9.1.1
+ruff==0.16.0
+
+# Les suivantes ne sont pas de l'outillage : ce sont les dépendances
+# RUNTIME, déclarées pour l'utilisateur dans `requirements.txt`, où elles
+# sont BORNÉES et non épinglées — chez un particulier, une version exacte
+# sans roue précompilée fait échouer l'installation.
+#
+# Ici, elles sont épinglées : le développement et l'intégration continue
+# doivent éprouver UNE version connue, sans quoi une régression n'est pas
+# reproductible d'une machine à l'autre (constat T-06). Ces épingles sont
+# donc les versions de référence citées par `requirements.txt`, et les deux
+# fichiers doivent rester cohérents — un test le vérifie.
+#
+# La suite de tests en dépend directement :
+#   - flask     : les tests de bout en bout passent par le client web ;
+#   - reportlab : cinq tests de la liasse PDF échouaient sans elle ;
+#   - werkzeug  : dépendance de flask, épinglée à part pour qu'une version
+#                 nouvelle ne change pas la CI sans qu'une ligne de code ait
+#                 changé (voir requirements.txt, constat H-21).
+flask==3.1.3
+werkzeug==3.1.9
+reportlab==5.0.1

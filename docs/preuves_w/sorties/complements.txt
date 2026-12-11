@@ -1,0 +1,5 @@
+assurance_geante {"base_identique": true, "colonne": 5, "http": 500, "ligne": 8}
+sans_lignes_actuel {"moteur": [["EMPRUNT_TABLEAU_ABSENT", "BLOQUANT"]]}
+centimes_serialiseur_reel {"divergences": [], "parcourus": 1000000}
+archives_reelles {"dossier": "dist", "ecarts": [], "identiques": true, "nombre": 17}
+archives_reelles {"dossier": "paquets-publies", "ecarts": ["SHA256SUMS", "compta_lmnp_client_v8.60.0.zip"], "identiques": false, "nombre": 6}

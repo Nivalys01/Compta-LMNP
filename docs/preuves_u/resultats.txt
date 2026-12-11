@@ -1,0 +1,48 @@
+A2-une {"compteurs": [1, 2, 1, 0], "resultat": "accepte"}
+A2-centime {"compteurs": [1, 2, 1, 0], "resultat": "accepte"}
+A2-zero {"compteurs": [0, 0, 0, 0], "resultat": "ValueError"}
+A2-negatif {"compteurs": [0, 0, 0, 0], "resultat": "ValueError"}
+A2-nan {"compteurs": [0, 0, 0, 0], "resultat": "ValueError"}
+A2-inf {"compteurs": [0, 0, 0, 0], "resultat": "ValueError"}
+A2-produit {"compteurs": [0, 0, 0, 0], "resultat": "ValueError"}
+A2-bien {"compteurs": [0, 0, 0, 0], "resultat": "ValueError"}
+A2-date {"compteurs": [0, 0, 0, 0], "resultat": "ValueError"}
+A3 {"compte164": 0.0, "echeances": 12, "sommes_egales": true}
+B4 {"annulees": [1, 2], "rejeu": 0, "seconde": "refusee", "solde616": 27.5, "solde661": 67.42}
+duplication_sans_assurance {"operations": [["2026-01-31", 12.0, "emprunt"], ["2026-02-28", 12.0, "duplication"]], "retour": {"ecriture_id": 2, "ecriture_num": 2, "montant": 12.0, "operation_id": 2}, "solde661": 24.0}
+suppression_homonyme {"apres": 0.0, "avant": 1200.0, "bilan": {"amortissements_030": 0, "capital_individuel_120": 0.0, "equilibre": true, "immo_corporelles_brut_028": 0.0, "immo_corporelles_net": 0.0, "resultat_exercice_136": 0, "total_actif_110": 0.0, "total_actif_net_112": 0.0, "total_capitaux_142": 0.0, "total_passif_180": 0.0}, "composants_restants": 1, "retour": {"ecriture_annulation": 2, "libelle": "Mobilier fictif", "valeur_brute": 1200.0}, "tableau": {"amort_debut": 600.0, "amort_diminutions": 0.0, "amort_fin": 720.0, "augmentations": 0.0, "brut_debut": 1200.0, "brut_fin": 1200.0, "diminutions": 0.0, "dotation": 120.0}}
+suppression_apres_reprise {"bilan": {"amortissements_030": 600.0, "capital_individuel_120": -600.0, "equilibre": true, "immo_corporelles_brut_028": 0.0, "immo_corporelles_net": -600.0, "resultat_exercice_136": 0, "total_actif_110": 0.0, "total_actif_net_112": -600.0, "total_capitaux_142": -600.0, "total_passif_180": -600.0}, "controles": [], "reprise": {"ecriture_num": 2, "par_compte": {"281840": 600.0}, "total": 600.0}, "reprise_restante": {"detail": [], "par_compte": {}, "total": 0.0}, "tableau": {"amort_debut": 0.0, "amort_diminutions": 0.0, "amort_fin": 0.0, "augmentations": 0.0, "brut_debut": 0.0, "brut_fin": 0.0, "diminutions": 0.0, "dotation": 0.0}}
+suppression_concurrente {"compteurs": [12, 36, 24, 12], "controle": [], "emprunts": 0, "solde661": 79.42}
+generation_tableau_perime {"comptabilise": 79.42, "compteurs": [12, 36, 24, 12], "tableau_interets": "39.32"}
+deux_emprunts {"cochee": false, "doublons": [{"date": "2026-01-31", "id": 2, "libelle": "Assurance emprunteur échéance 1/12 - Banque fictive", "montant": 2.5, "source": "emprunt", "type": "assurance_emprunteur"}]}
+atomicite-saisir_ventilee {"apres": [0, 0, 0, 0], "avant": [0, 0, 0, 0]}
+atomicite-saisir {"apres": [0, 0, 0, 0], "avant": [0, 0, 0, 0]}
+consommateurs {"alur": 0, "doublons": [], "loyers_manquants": 1, "periodes": [], "quittance": {"charges": 0.0, "loyer": 800.0}}
+bases_temporaires {"repertoire": "/tmp/audit-u-dw_g9b05"}
+annulation_unique {"rejeu": 0, "solde616": 0.0, "solde661": 0.0}
+reprise-False {"bis": "refuse deja coherent", "lignes": [["281840", 300.0, 0.0], ["108000", 0.0, 300.0]], "retour": {"ecriture_num": 3, "par_compte": {"281840": -300.0}, "total": -300.0}, "solde28": -600.0}
+reprise-True {"bis": "refuse deja coherent", "lignes": [["281810", 0.0, 300.0], ["281840", 300.0, 0.0]], "retour": {"ecriture_num": 3, "par_compte": {"281810": 300.0, "281840": -300.0}, "total": 0.0}, "solde28": -600.0}
+doublon-7jours {"cochee": false, "doublons": 1}
+doublon-8jours {"cochee": true, "doublons": 0}
+recurrente-7jours {"cochee": false, "doublons": 1}
+recurrente-8jours {"cochee": true, "doublons": 0}
+recurrente_suspendue_concurrente {"actif": 0, "charges": 25.0, "creees": 1}
+idempotence {"compteurs": [12, 36, 24, 12], "premier": 12, "refus_date_rang": [true, true], "second": 0}
+tableau_sans_reecriture {"identique": true, "solde164": 0.0}
+alur_ventile {"apres": 0, "avant": 25.0}
+depot-True {"fec_balance_controles_inchanges": true}
+depot-False {"fec_balance_controles_inchanges": true}
+migration8_11 {"fec_balance_controles_identiques": true}
+controle-tableau-vide {"apres": [], "avant": ["Anomalie(niveau='AVERTISSEMENT', code='EMPRUNT_INTERETS', message=\"Intérêts d'emprunt 2026 : les tableaux de remboursement en prévoient 79,42 € (échéances du 31/01/2026 au 31/12/2026), la comptabilité en porte 0,00 € en 661100 sur la même période — écart -79,42 € : des échéances ne sont pas générées (onglet Emprunts), ou des intérêts sont rangés dans un autre compte (voir INTERETS_MAL_CLASSES).\")"], "controle_general": [], "emprunts": 1}
+controle-tableau-absent {"apres": [], "avant": ["Anomalie(niveau='AVERTISSEMENT', code='EMPRUNT_INTERETS', message=\"Intérêts d'emprunt 2026 : les tableaux de remboursement en prévoient 79,42 € (échéances du 31/01/2026 au 31/12/2026), la comptabilité en porte 0,00 € en 661100 sur la même période — écart -79,42 € : des échéances ne sont pas générées (onglet Emprunts), ou des intérêts sont rangés dans un autre compte (voir INTERETS_MAL_CLASSES).\")"], "controle_general": [], "emprunts": 1}
+csv_trois_decimales {"resultat": "Fichier refusé, tableau inchangé. Ligne 2 : interets « 12,001 » : séparateur ambigu (milliers ou décimales ?). Écrivez 1234 ou 1,23.", "tableau_intact": true}
+invariants_ecritures {"bases": 33, "violations": []}
+bornes-emprunts-court {"creees": 8, "dates": ["2026-03-31", "2026-04-30", "2026-05-31", "2026-06-30", "2026-07-31", "2026-08-31", "2026-09-30", "2026-10-31"]}
+bornes-recurrentes-court {"creees": 8, "dates": ["2026-03-31", "2026-04-30", "2026-05-31", "2026-06-30", "2026-07-31", "2026-08-31", "2026-09-30", "2026-10-31"]}
+bornes-emprunts-clos {"creees": 0, "dates": []}
+bornes-recurrentes-clos {"creees": 0, "dates": []}
+bornes-emprunts-futur {"creees": 4, "dates": ["2026-01-31", "2026-02-28", "2026-03-31", "2026-04-30"]}
+bornes-recurrentes-futur {"creees": 4, "dates": ["2026-01-31", "2026-02-28", "2026-03-31", "2026-04-30"]}
+bornes-emprunts-cession {"creees": 3, "dates": ["2026-01-31", "2026-02-28", "2026-03-31"]}
+bornes-recurrentes-cession {"creees": 3, "dates": ["2026-01-31", "2026-02-28", "2026-03-31"]}
+deux_emprunts_generation {"charges_second_attendues": "26.50", "creees_second": 0, "montant_operations": 14.5}

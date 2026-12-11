@@ -1,0 +1,180 @@
+{
+  "modules/emprunts.py": {
+    "lire_montant": [
+      119,
+      37
+    ],
+    "_texte": [
+      190,
+      12
+    ],
+    "euros_fr": [
+      204,
+      9
+    ],
+    "assurer_schema": [
+      380,
+      35
+    ],
+    "_transaction": [
+      625,
+      22
+    ],
+    "_exercice": [
+      1151,
+      5
+    ]
+  },
+  "modules/echeancier.py": {
+    "assurer_schema": [
+      160,
+      19
+    ],
+    "assurer_rang": [
+      181,
+      11
+    ],
+    "_exercices": [
+      196,
+      4
+    ],
+    "generer": [
+      344,
+      64
+    ]
+  },
+  "modules/operations.py": {
+    "annuler": [
+      526,
+      69
+    ]
+  },
+  "modules/recurrentes.py": {
+    "assurer_schema": [
+      58,
+      19
+    ],
+    "_texte": [
+      93,
+      10
+    ],
+    "periode_par_defaut": [
+      334,
+      6
+    ]
+  },
+  "modules/depots.py": {
+    "assurer_schema": [
+      101,
+      22
+    ],
+    "_texte": [
+      193,
+      12
+    ]
+  },
+  "modules/emprunts_web.py": {
+    "_periode_exercice": [
+      35,
+      6
+    ],
+    "_ligne_apercu": [
+      43,
+      11
+    ]
+  },
+  "modules/recurrentes_web.py": {
+    "_ligne_vue": [
+      34,
+      10
+    ]
+  },
+  "modules/formats.py": {
+    "eur": [
+      30,
+      21
+    ]
+  },
+  "modules/emprunts_cli.py": {
+    "_periode": [
+      28,
+      8
+    ],
+    "_afficher_apercu": [
+      38,
+      15
+    ]
+  },
+  "cli.py": {
+    "_periode": [
+      281,
+      6
+    ],
+    "_afficher_apercu": [
+      289,
+      13
+    ]
+  },
+  "tests/test_emprunts.py": {
+    "_contenu": [
+      1079,
+      10
+    ],
+    "_client": [
+      1130,
+      7
+    ],
+    "web": [
+      1140,
+      7
+    ],
+    "_db": [
+      1149,
+      4
+    ],
+    "_cli": [
+      1353,
+      5
+    ]
+  },
+  "tests/test_recurrentes.py": {
+    "_contenu": [
+      623,
+      10
+    ],
+    "_client": [
+      665,
+      8
+    ],
+    "web": [
+      676,
+      7
+    ],
+    "_db": [
+      685,
+      4
+    ],
+    "_cli": [
+      816,
+      6
+    ]
+  },
+  "tests/test_suivi_depot.py": {
+    "_contenu": [
+      546,
+      11
+    ],
+    "_client": [
+      589,
+      8
+    ],
+    "web": [
+      600,
+      7
+    ],
+    "_cli": [
+      675,
+      6
+    ]
+  }
+}

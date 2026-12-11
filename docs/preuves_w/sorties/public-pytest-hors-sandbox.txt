@@ -1,0 +1,57 @@
+......................................s...............s.s.......ss...... [  4%]
+........................................................sss............. [  9%]
+........................................................................ [ 14%]
+........................................................................ [ 19%]
+.................................s.................sssssssssssssss...... [ 23%]
+.................sssssssssssssssssssssssssssssssssssssssssss............ [ 28%]
+..ssssssssss....s...................ssssssssssssssssss.................. [ 33%]
+........................................................................ [ 38%]
+......................................................s........s.s...... [ 43%]
+...ssss.................s............................................... [ 47%]
+........................................................................ [ 52%]
+........................................................................ [ 57%]
+........................................................................ [ 62%]
+........................................................................ [ 66%]
+.....................................................................ss. [ 71%]
+..s..................s........................s......................... [ 76%]
+........................................................................ [ 81%]
+.....................ssssssss................sssssssssssssssssssssssssss [ 86%]
+ssss..................................................................s. [ 90%]
+.s.........................................................ssssss....... [ 95%]
+.................................................................        [100%]
+=========================== short test summary info ============================
+SKIPPED [14] tests/conftest.py:221: exige le dossier privé (reference/ + seed_exemple.sql) : les gardes de publication refusent de conclure sans empreintes — voir passe F, constats F-01 et F-03
+SKIPPED [1] tests/test_audit_production.py:365: dossier de référence absent
+SKIPPED [1] tests/test_audit_production.py:559: liste des termes absente (dossier privé)
+SKIPPED [15] tests/test_j0_j1.py: test de calage sur données réelles — jeu non publié (voir README, section « Tests »)
+SKIPPED [8] tests/test_j3.py:40: test de calage sur données réelles — jeu non publié (voir README, section « Tests »)
+SKIPPED [13] tests/test_j3.py: test de calage sur données réelles — jeu non publié (voir README, section « Tests »)
+SKIPPED [3] tests/test_j3.py:73: test de calage sur données réelles — jeu non publié (voir README, section « Tests »)
+SKIPPED [5] tests/test_j4_j5.py:29: test de calage sur données réelles — jeu non publié (voir README, section « Tests »)
+SKIPPED [14] tests/test_j4_j5.py: test de calage sur données réelles — jeu non publié (voir README, section « Tests »)
+SKIPPED [10] tests/test_j9_release.py: test de calage sur données réelles — jeu non publié (voir README, section « Tests »)
+SKIPPED [1] tests/test_lanceur.py:50: could not import 'cryptography': No module named 'cryptography'
+SKIPPED [3] tests/test_or_liasses_reelles.py:79: test de calage sur données réelles — jeu non publié (voir README, section « Tests »)
+SKIPPED [3] tests/test_or_liasses_reelles.py: test de calage sur données réelles — jeu non publié (voir README, section « Tests »)
+SKIPPED [12] tests/test_or_liasses_reelles.py:131: test de calage sur données réelles — jeu non publié (voir README, section « Tests »)
+SKIPPED [1] tests/test_passe_f.py:106: dossier privé absent sur cette machine
+SKIPPED [1] tests/test_passe_f.py:148: dossier privé absent sur cette machine
+SKIPPED [1] tests/test_passe_f.py:215: dossier privé absent sur cette machine
+SKIPPED [1] tests/test_passe_f.py:312: dossier privé absent sur cette machine
+SKIPPED [1] tests/test_passe_f.py:324: dossier privé absent sur cette machine
+SKIPPED [1] tests/test_passe_f.py:342: dossier privé absent sur cette machine
+SKIPPED [1] tests/test_passe_f.py:372: dossier privé absent sur cette machine
+SKIPPED [1] tests/test_qualite.py:16: ruff non installé (pip install ruff)
+SKIPPED [8] tests/test_reprise_liasse.py: test de calage sur données réelles — jeu non publié (voir README, section « Tests »)
+SKIPPED [3] tests/test_stress_web_fec.py:52: test de calage sur données réelles — jeu non publié (voir README, section « Tests »)
+SKIPPED [5] tests/test_stress_web_fec.py:64: test de calage sur données réelles — jeu non publié (voir README, section « Tests »)
+SKIPPED [15] tests/test_stress_web_fec.py: test de calage sur données réelles — jeu non publié (voir README, section « Tests »)
+SKIPPED [5] tests/test_stress_web_fec.py:164: test de calage sur données réelles — jeu non publié (voir README, section « Tests »)
+SKIPPED [3] tests/test_stress_web_fec.py:176: test de calage sur données réelles — jeu non publié (voir README, section « Tests »)
+SKIPPED [1] tests/test_usage_reel.py:1297: dossier de référence absent
+SKIPPED [1] tests/test_usage_reel.py:1311: dossier de référence absent
+SKIPPED [1] tests/test_usage_reel.py:1325: dossier de référence absent
+SKIPPED [1] tests/test_usage_reel.py:1338: dossier de référence absent
+SKIPPED [1] tests/test_usage_reel.py:1359: dossier de référence absent
+SKIPPED [1] tests/test_usage_reel.py:1408: dossier de référence absent
+1349 passed, 156 skipped in 11.19s

@@ -1,0 +1,7 @@
+web_rejeu 302 302 12 12
+saisie True True
+web_duplication_deux_parts_refusee True 12
+web_duplication_une_part {'annee': ['2026'], 'ok': ['Opération dupliquée au mois suivant : interets_emprunt 12.00 € le 28/02/2026 (BQ n°2).']} 2
+cli_rejeu emprunt 12 12
+cli_rejeu recurrent 12 12
+import_apres_echeance (1, 0) [(1, 2, 14.5), (2, 1, 25.0)]

@@ -1,0 +1,154 @@
+JournalCode	JournalLib	EcritureNum	EcritureDate	CompteNum	CompteLib	CompAuxNum	CompAuxLib	PieceRef	PieceDate	EcritureLib	Debit	Credit	EcritureLet	DateLet	ValidDate	Montantdevise	Idevise
+AN	A Nouveaux	1	20250101	108000	Exploitant			NA	20250101	A Nouveaux	0,00	130782,88			20250101		
+AN	A Nouveaux	1	20250101	211550	Terrain			NA	20250101	A Nouveaux	17604,00	0,00			20250101		
+AN	A Nouveaux	1	20250101	213150	Bâtiment			NA	20250101	A Nouveaux	90700,00	0,00			20250101		
+AN	A Nouveaux	1	20250101	218100	Installation et agencement			NA	20250101	A Nouveaux	35800,00	0,00			20250101		
+AN	A Nouveaux	1	20250101	218400	Mobilier			NA	20250101	A Nouveaux	9976,00	0,00			20250101		
+AN	A Nouveaux	1	20250101	281315	Amort. Bâtiment			NA	20250101	A Nouveaux	0,00	8529,26			20250101		
+AN	A Nouveaux	1	20250101	281810	Amort. Installation et agencement			NA	20250101	A Nouveaux	0,00	9961,27			20250101		
+AN	A Nouveaux	1	20250101	281840	Amort. Mobilier			NA	20250101	A Nouveaux	0,00	5470,35			20250101		
+AN	A Nouveaux	1	20250101	120000	Résultat de l'exercice			NA	20250101	A Nouveaux - résultat reporté	663,76	0,00			20250101		
+OD	Opérations diverses	2	20250101	108000	Exploitant			NA	20250101	Affectation du résultat	663,76	0,00			20250101		
+OD	Opérations diverses	2	20250101	120000	Résultat de l'exercice			NA	20250101	Affectation du résultat	0,00	663,76			20250101		
+BQ	Banque	3	20250105	108000	Exploitant			2025-01	20250105	Loyer	725,00	0,00			20250105		
+BQ	Banque	3	20250105	708810	Loyers et autres produits			2025-01	20250105	Loyer	0,00	725,00			20250105		
+BQ	Banque	4	20250105	108000	Exploitant			2025-01	20250105	Provision sur charges	45,00	0,00			20250105		
+BQ	Banque	4	20250105	708810	Loyers et autres produits			2025-01	20250105	Provision sur charges	0,00	45,00			20250105		
+BQ	Banque	5	20250112	626210	Télécoms			2025-01	20250112	Box internet du logement	19,99	0,00			20250112		
+BQ	Banque	5	20250112	108000	Exploitant			2025-01	20250112	Box internet du logement	0,00	19,99			20250112		
+BQ	Banque	6	20250128	627810	Frais bancaires courants			2025-01	20250128	Frais de tenue de compte	4,00	0,00			20250128		
+BQ	Banque	6	20250128	108000	Exploitant			2025-01	20250128	Frais de tenue de compte	0,00	4,00			20250128		
+BQ	Banque	7	20250205	108000	Exploitant			2025-02	20250205	Loyer	725,00	0,00			20250205		
+BQ	Banque	7	20250205	708810	Loyers et autres produits			2025-02	20250205	Loyer	0,00	725,00			20250205		
+BQ	Banque	8	20250205	108000	Exploitant			2025-02	20250205	Provision sur charges	45,00	0,00			20250205		
+BQ	Banque	8	20250205	708810	Loyers et autres produits			2025-02	20250205	Provision sur charges	0,00	45,00			20250205		
+BQ	Banque	9	20250210	616110	Primes assurances			2025-02	20250210	Assurance propriétaire non occupant	180,00	0,00			20250210		
+BQ	Banque	9	20250210	108000	Exploitant			2025-02	20250210	Assurance propriétaire non occupant	0,00	180,00			20250210		
+BQ	Banque	10	20250212	626210	Télécoms			2025-02	20250212	Box internet du logement	19,99	0,00			20250212		
+BQ	Banque	10	20250212	108000	Exploitant			2025-02	20250212	Box internet du logement	0,00	19,99			20250212		
+BQ	Banque	11	20250228	627810	Frais bancaires courants			2025-02	20250228	Frais de tenue de compte	4,00	0,00			20250228		
+BQ	Banque	11	20250228	108000	Exploitant			2025-02	20250228	Frais de tenue de compte	0,00	4,00			20250228		
+BQ	Banque	12	20250301	614100	Charges locatives et de copropriété			2025-03	20250301	Appel de charges de copropriété	275,00	0,00			20250301		
+BQ	Banque	12	20250301	108000	Exploitant			2025-03	20250301	Appel de charges de copropriété	0,00	275,00			20250301		
+BQ	Banque	13	20250301	614100	Charges locatives et de copropriété			2025-03	20250301	Fonds de travaux	12,00	0,00			20250301		
+BQ	Banque	13	20250301	108000	Exploitant			2025-03	20250301	Fonds de travaux	0,00	12,00			20250301		
+BQ	Banque	14	20250305	108000	Exploitant			2025-03	20250305	Loyer	725,00	0,00			20250305		
+BQ	Banque	14	20250305	708810	Loyers et autres produits			2025-03	20250305	Loyer	0,00	725,00			20250305		
+BQ	Banque	15	20250305	108000	Exploitant			2025-03	20250305	Provision sur charges	45,00	0,00			20250305		
+BQ	Banque	15	20250305	708810	Loyers et autres produits			2025-03	20250305	Provision sur charges	0,00	45,00			20250305		
+BQ	Banque	16	20250312	626210	Télécoms			2025-03	20250312	Box internet du logement	19,99	0,00			20250312		
+BQ	Banque	16	20250312	108000	Exploitant			2025-03	20250312	Box internet du logement	0,00	19,99			20250312		
+BQ	Banque	17	20250320	622610	Honoraires comptables			2025-03	20250320	Honoraires comptables	240,00	0,00			20250320		
+BQ	Banque	17	20250320	108000	Exploitant			2025-03	20250320	Honoraires comptables	0,00	240,00			20250320		
+BQ	Banque	18	20250328	627810	Frais bancaires courants			2025-03	20250328	Frais de tenue de compte	4,00	0,00			20250328		
+BQ	Banque	18	20250328	108000	Exploitant			2025-03	20250328	Frais de tenue de compte	0,00	4,00			20250328		
+BQ	Banque	19	20250405	108000	Exploitant			2025-04	20250405	Loyer	725,00	0,00			20250405		
+BQ	Banque	19	20250405	708810	Loyers et autres produits			2025-04	20250405	Loyer	0,00	725,00			20250405		
+BQ	Banque	20	20250405	108000	Exploitant			2025-04	20250405	Provision sur charges	45,00	0,00			20250405		
+BQ	Banque	20	20250405	708810	Loyers et autres produits			2025-04	20250405	Provision sur charges	0,00	45,00			20250405		
+BQ	Banque	21	20250412	626210	Télécoms			2025-04	20250412	Box internet du logement	19,99	0,00			20250412		
+BQ	Banque	21	20250412	108000	Exploitant			2025-04	20250412	Box internet du logement	0,00	19,99			20250412		
+BQ	Banque	22	20250428	627810	Frais bancaires courants			2025-04	20250428	Frais de tenue de compte	4,00	0,00			20250428		
+BQ	Banque	22	20250428	108000	Exploitant			2025-04	20250428	Frais de tenue de compte	0,00	4,00			20250428		
+BQ	Banque	23	20250505	108000	Exploitant			2025-05	20250505	Loyer	725,00	0,00			20250505		
+BQ	Banque	23	20250505	708810	Loyers et autres produits			2025-05	20250505	Loyer	0,00	725,00			20250505		
+BQ	Banque	24	20250505	108000	Exploitant			2025-05	20250505	Provision sur charges	45,00	0,00			20250505		
+BQ	Banque	24	20250505	708810	Loyers et autres produits			2025-05	20250505	Provision sur charges	0,00	45,00			20250505		
+BQ	Banque	25	20250512	626210	Télécoms			2025-05	20250512	Box internet du logement	19,99	0,00			20250512		
+BQ	Banque	25	20250512	108000	Exploitant			2025-05	20250512	Box internet du logement	0,00	19,99			20250512		
+BQ	Banque	26	20250518	615200	Maintenance sur immobilier			2025-05	20250518	Entretien chaudière	260,00	0,00			20250518		
+BQ	Banque	26	20250518	108000	Exploitant			2025-05	20250518	Entretien chaudière	0,00	260,00			20250518		
+BQ	Banque	27	20250528	627810	Frais bancaires courants			2025-05	20250528	Frais de tenue de compte	4,00	0,00			20250528		
+BQ	Banque	27	20250528	108000	Exploitant			2025-05	20250528	Frais de tenue de compte	0,00	4,00			20250528		
+BQ	Banque	28	20250601	614100	Charges locatives et de copropriété			2025-06	20250601	Appel de charges de copropriété	275,00	0,00			20250601		
+BQ	Banque	28	20250601	108000	Exploitant			2025-06	20250601	Appel de charges de copropriété	0,00	275,00			20250601		
+BQ	Banque	29	20250601	614100	Charges locatives et de copropriété			2025-06	20250601	Fonds de travaux	12,00	0,00			20250601		
+BQ	Banque	29	20250601	108000	Exploitant			2025-06	20250601	Fonds de travaux	0,00	12,00			20250601		
+BQ	Banque	30	20250605	108000	Exploitant			2025-06	20250605	Loyer	725,00	0,00			20250605		
+BQ	Banque	30	20250605	708810	Loyers et autres produits			2025-06	20250605	Loyer	0,00	725,00			20250605		
+BQ	Banque	31	20250605	108000	Exploitant			2025-06	20250605	Provision sur charges	45,00	0,00			20250605		
+BQ	Banque	31	20250605	708810	Loyers et autres produits			2025-06	20250605	Provision sur charges	0,00	45,00			20250605		
+BQ	Banque	32	20250612	626210	Télécoms			2025-06	20250612	Box internet du logement	19,99	0,00			20250612		
+BQ	Banque	32	20250612	108000	Exploitant			2025-06	20250612	Box internet du logement	0,00	19,99			20250612		
+BQ	Banque	33	20250628	627810	Frais bancaires courants			2025-06	20250628	Frais de tenue de compte	4,00	0,00			20250628		
+BQ	Banque	33	20250628	108000	Exploitant			2025-06	20250628	Frais de tenue de compte	0,00	4,00			20250628		
+BQ	Banque	34	20250705	108000	Exploitant			2025-07	20250705	Loyer	725,00	0,00			20250705		
+BQ	Banque	34	20250705	708810	Loyers et autres produits			2025-07	20250705	Loyer	0,00	725,00			20250705		
+BQ	Banque	35	20250705	108000	Exploitant			2025-07	20250705	Provision sur charges	45,00	0,00			20250705		
+BQ	Banque	35	20250705	708810	Loyers et autres produits			2025-07	20250705	Provision sur charges	0,00	45,00			20250705		
+BQ	Banque	36	20250712	626210	Télécoms			2025-07	20250712	Box internet du logement	19,99	0,00			20250712		
+BQ	Banque	36	20250712	108000	Exploitant			2025-07	20250712	Box internet du logement	0,00	19,99			20250712		
+BQ	Banque	37	20250728	627810	Frais bancaires courants			2025-07	20250728	Frais de tenue de compte	4,00	0,00			20250728		
+BQ	Banque	37	20250728	108000	Exploitant			2025-07	20250728	Frais de tenue de compte	0,00	4,00			20250728		
+BQ	Banque	38	20250805	108000	Exploitant			2025-08	20250805	Loyer	725,00	0,00			20250805		
+BQ	Banque	38	20250805	708810	Loyers et autres produits			2025-08	20250805	Loyer	0,00	725,00			20250805		
+BQ	Banque	39	20250805	108000	Exploitant			2025-08	20250805	Provision sur charges	45,00	0,00			20250805		
+BQ	Banque	39	20250805	708810	Loyers et autres produits			2025-08	20250805	Provision sur charges	0,00	45,00			20250805		
+BQ	Banque	40	20250812	626210	Télécoms			2025-08	20250812	Box internet du logement	19,99	0,00			20250812		
+BQ	Banque	40	20250812	108000	Exploitant			2025-08	20250812	Box internet du logement	0,00	19,99			20250812		
+BQ	Banque	41	20250828	627810	Frais bancaires courants			2025-08	20250828	Frais de tenue de compte	4,00	0,00			20250828		
+BQ	Banque	41	20250828	108000	Exploitant			2025-08	20250828	Frais de tenue de compte	0,00	4,00			20250828		
+BQ	Banque	42	20250901	614100	Charges locatives et de copropriété			2025-09	20250901	Appel de charges de copropriété	275,00	0,00			20250901		
+BQ	Banque	42	20250901	108000	Exploitant			2025-09	20250901	Appel de charges de copropriété	0,00	275,00			20250901		
+BQ	Banque	43	20250901	614100	Charges locatives et de copropriété			2025-09	20250901	Fonds de travaux	12,00	0,00			20250901		
+BQ	Banque	43	20250901	108000	Exploitant			2025-09	20250901	Fonds de travaux	0,00	12,00			20250901		
+BQ	Banque	44	20250905	108000	Exploitant			2025-09	20250905	Loyer	725,00	0,00			20250905		
+BQ	Banque	44	20250905	708810	Loyers et autres produits			2025-09	20250905	Loyer	0,00	725,00			20250905		
+BQ	Banque	45	20250905	108000	Exploitant			2025-09	20250905	Provision sur charges	45,00	0,00			20250905		
+BQ	Banque	45	20250905	708810	Loyers et autres produits			2025-09	20250905	Provision sur charges	0,00	45,00			20250905		
+BQ	Banque	46	20250912	626210	Télécoms			2025-09	20250912	Box internet du logement	19,99	0,00			20250912		
+BQ	Banque	46	20250912	108000	Exploitant			2025-09	20250912	Box internet du logement	0,00	19,99			20250912		
+BQ	Banque	47	20250928	627810	Frais bancaires courants			2025-09	20250928	Frais de tenue de compte	4,00	0,00			20250928		
+BQ	Banque	47	20250928	108000	Exploitant			2025-09	20250928	Frais de tenue de compte	0,00	4,00			20250928		
+BQ	Banque	48	20251005	108000	Exploitant			2025-10	20251005	Loyer	725,00	0,00			20251005		
+BQ	Banque	48	20251005	708810	Loyers et autres produits			2025-10	20251005	Loyer	0,00	725,00			20251005		
+BQ	Banque	49	20251005	108000	Exploitant			2025-10	20251005	Provision sur charges	45,00	0,00			20251005		
+BQ	Banque	49	20251005	708810	Loyers et autres produits			2025-10	20251005	Provision sur charges	0,00	45,00			20251005		
+BQ	Banque	50	20251012	626210	Télécoms			2025-10	20251012	Box internet du logement	19,99	0,00			20251012		
+BQ	Banque	50	20251012	108000	Exploitant			2025-10	20251012	Box internet du logement	0,00	19,99			20251012		
+BQ	Banque	51	20251015	635130	Autres impots locaux			2025-10	20251015	Taxe foncière	828,00	0,00			20251015		
+BQ	Banque	51	20251015	108000	Exploitant			2025-10	20251015	Taxe foncière	0,00	828,00			20251015		
+BQ	Banque	52	20251028	627810	Frais bancaires courants			2025-10	20251028	Frais de tenue de compte	4,00	0,00			20251028		
+BQ	Banque	52	20251028	108000	Exploitant			2025-10	20251028	Frais de tenue de compte	0,00	4,00			20251028		
+BQ	Banque	53	20251105	108000	Exploitant			2025-11	20251105	Loyer	725,00	0,00			20251105		
+BQ	Banque	53	20251105	708810	Loyers et autres produits			2025-11	20251105	Loyer	0,00	725,00			20251105		
+BQ	Banque	54	20251105	108000	Exploitant			2025-11	20251105	Provision sur charges	45,00	0,00			20251105		
+BQ	Banque	54	20251105	708810	Loyers et autres produits			2025-11	20251105	Provision sur charges	0,00	45,00			20251105		
+BQ	Banque	55	20251108	628800	Autres charges			2025-11	20251108	Frais divers	35,00	0,00			20251108		
+BQ	Banque	55	20251108	108000	Exploitant			2025-11	20251108	Frais divers	0,00	35,00			20251108		
+BQ	Banque	56	20251112	626210	Télécoms			2025-11	20251112	Box internet du logement	19,99	0,00			20251112		
+BQ	Banque	56	20251112	108000	Exploitant			2025-11	20251112	Box internet du logement	0,00	19,99			20251112		
+BQ	Banque	57	20251128	627810	Frais bancaires courants			2025-11	20251128	Frais de tenue de compte	4,00	0,00			20251128		
+BQ	Banque	57	20251128	108000	Exploitant			2025-11	20251128	Frais de tenue de compte	0,00	4,00			20251128		
+BQ	Banque	58	20251201	614100	Charges locatives et de copropriété			2025-12	20251201	Appel de charges de copropriété	275,00	0,00			20251201		
+BQ	Banque	58	20251201	108000	Exploitant			2025-12	20251201	Appel de charges de copropriété	0,00	275,00			20251201		
+BQ	Banque	59	20251201	614100	Charges locatives et de copropriété			2025-12	20251201	Fonds de travaux	12,00	0,00			20251201		
+BQ	Banque	59	20251201	108000	Exploitant			2025-12	20251201	Fonds de travaux	0,00	12,00			20251201		
+BQ	Banque	60	20251205	108000	Exploitant			2025-12	20251205	Loyer	725,00	0,00			20251205		
+BQ	Banque	60	20251205	708810	Loyers et autres produits			2025-12	20251205	Loyer	0,00	725,00			20251205		
+BQ	Banque	61	20251205	108000	Exploitant			2025-12	20251205	Provision sur charges	45,00	0,00			20251205		
+BQ	Banque	61	20251205	708810	Loyers et autres produits			2025-12	20251205	Provision sur charges	0,00	45,00			20251205		
+BQ	Banque	62	20251212	626210	Télécoms			2025-12	20251212	Box internet du logement	19,99	0,00			20251212		
+BQ	Banque	62	20251212	108000	Exploitant			2025-12	20251212	Box internet du logement	0,00	19,99			20251212		
+BQ	Banque	63	20251215	635110	Contribution Economique Territoriale			2025-12	20251215	Cotisation foncière des entreprises	214,00	0,00			20251215		
+BQ	Banque	63	20251215	108000	Exploitant			2025-12	20251215	Cotisation foncière des entreprises	0,00	214,00			20251215		
+BQ	Banque	64	20251228	627810	Frais bancaires courants			2025-12	20251228	Frais de tenue de compte	4,00	0,00			20251228		
+BQ	Banque	64	20251228	108000	Exploitant			2025-12	20251228	Frais de tenue de compte	0,00	4,00			20251228		
+OD	Opérations diverses	65	20251231	681120	Dotation Amort. Corpo.			DAA	20251231	DAA - Gros oeuvre - Appartement de démonstration	1280,00	0,00			20251231		
+OD	Opérations diverses	65	20251231	281315	Amort. Bâtiment			DAA	20251231	DAA - Gros oeuvre - Appartement de démonstration	0,00	1280,00			20251231		
+OD	Opérations diverses	65	20251231	681120	Dotation Amort. Corpo.			DAA	20251231	DAA - Toiture et étanchéité - Appartement de démonstration	360,00	0,00			20251231		
+OD	Opérations diverses	65	20251231	281315	Amort. Bâtiment			DAA	20251231	DAA - Toiture et étanchéité - Appartement de démonstration	0,00	360,00			20251231		
+OD	Opérations diverses	65	20251231	681120	Dotation Amort. Corpo.			DAA	20251231	DAA - Installations techniques - Appartement de démonstration	575,00	0,00			20251231		
+OD	Opérations diverses	65	20251231	281315	Amort. Bâtiment			DAA	20251231	DAA - Installations techniques - Appartement de démonstration	0,00	575,00			20251231		
+OD	Opérations diverses	65	20251231	681120	Dotation Amort. Corpo.			DAA	20251231	DAA - Travaux - Fenêtres double vitrage - Appartement de démonstration	310,00	0,00			20251231		
+OD	Opérations diverses	65	20251231	281315	Amort. Bâtiment			DAA	20251231	DAA - Travaux - Fenêtres double vitrage - Appartement de démonstration	0,00	310,00			20251231		
+OD	Opérations diverses	65	20251231	681120	Dotation Amort. Corpo.			DAA	20251231	DAA - Agencements intérieurs - Appartement de démonstration	1733,33	0,00			20251231		
+OD	Opérations diverses	65	20251231	281810	Amort. Installation et agencement			DAA	20251231	DAA - Agencements intérieurs - Appartement de démonstration	0,00	1733,33			20251231		
+OD	Opérations diverses	65	20251231	681120	Dotation Amort. Corpo.			DAA	20251231	DAA - Cuisine équipée - Appartement de démonstration	980,00	0,00			20251231		
+OD	Opérations diverses	65	20251231	281810	Amort. Installation et agencement			DAA	20251231	DAA - Cuisine équipée - Appartement de démonstration	0,00	980,00			20251231		
+OD	Opérations diverses	65	20251231	681120	Dotation Amort. Corpo.			DAA	20251231	DAA - Mobilier - Appartement de démonstration	807,14	0,00			20251231		
+OD	Opérations diverses	65	20251231	281840	Amort. Mobilier			DAA	20251231	DAA - Mobilier - Appartement de démonstration	0,00	807,14			20251231		
+OD	Opérations diverses	65	20251231	681120	Dotation Amort. Corpo.			DAA	20251231	DAA - Électroménager - Appartement de démonstration	629,20	0,00			20251231		
+OD	Opérations diverses	65	20251231	281840	Amort. Mobilier			DAA	20251231	DAA - Électroménager - Appartement de démonstration	0,00	629,20			20251231		
+OD	Opérations diverses	65	20251231	681120	Dotation Amort. Corpo.			DAA	20251231	DAA - Mobilier - Literie - Appartement de démonstration	236,00	0,00			20251231		
+OD	Opérations diverses	65	20251231	281840	Amort. Mobilier			DAA	20251231	DAA - Mobilier - Literie - Appartement de démonstration	0,00	236,00			20251231		

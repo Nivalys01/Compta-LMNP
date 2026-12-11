@@ -1,0 +1,10 @@
+{
+  "dist": {
+    "identique": true,
+    "fichiers": 17
+  },
+  "paquets-publies": {
+    "identique": true,
+    "fichiers": 6
+  }
+}

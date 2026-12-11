@@ -1,0 +1,11 @@
+schema_8_11 {"divergences": {}, "tables_comparees": 23}
+palier_index_absent {"index_recree": true}
+paquet {"embarques": {"modules/echeancier.py": true, "modules/emprunts.py": true, "modules/emprunts_cli.py": true, "modules/emprunts_web.py": true, "modules/formulaires.py": true, "modules/routes.py": true}, "integrite": "ok", "version": "8.59.0"}
+demarrage_paquet {"code": 0, "refus_nomme": false, "sortie": "{\"importe\": true, \"pages\": {\"/saisie\": [200, false], \"/liasse\": [200, false], \"/emprunts\": [200, false], \"/immobilisations\": [200, false], \"/reglementation\": [200, false]}}"}
+module_manquant {"code": 0, "refus_nomme": true, "sortie": "{\"refus\": \"1\", \"fiscal_importe\": false}"}
+module_modifie {"code": 0, "refus_nomme": false, "sortie": "{\"importe\": true, \"pages\": {\"/saisie\": [200, true], \"/liasse\": [200, true], \"/emprunts\": [200, true], \"/immobilisations\": [200, true], \"/reglementation\": [200, true]}}"}
+manifeste_vide {"code": 0, "refus_nomme": false, "sortie": "{\"importe\": true, \"pages\": {\"/saisie\": [200, false], \"/liasse\": [200, false], \"/emprunts\": [200, false], \"/immobilisations\": [200, false], \"/reglementation\": [200, false]}}", "verdict": {"differents": [], "manquants": [], "statut": "ok", "version": "8.59.0"}}
+garde_distribution {"code_session": 1, "contenu_modifie": true, "ecarts": ["modifié : archive.zip"], "mode": "modification_normale"}
+garde_distribution {"code_session": 0, "contenu_modifie": true, "ecarts": [], "mode": "meme_taille_meme_date"}
+garde_distribution {"code_session": 0, "contenu_modifie": true, "ecarts": [], "mode": "sous_repertoire"}
+paquet_temporaire {"chemin": "/tmp/audit-w-fictif-je702_gp/decompresse/compta_lmnp"}

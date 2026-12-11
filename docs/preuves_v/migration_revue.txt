@@ -1,0 +1,4 @@
+{"schema": "9", "etape": "creer", "liasses_et_anomalies_identiques_au_schema9": true}
+{"schema": "10", "etape": "migrer", "liasses_et_anomalies_identiques_au_schema9": true}
+{"schema": "11", "etape": "migrer", "liasses_et_anomalies_identiques_au_schema9": true}
+{"schema": "11", "etape": "depot", "liasses_et_anomalies_identiques_au_schema9": true}

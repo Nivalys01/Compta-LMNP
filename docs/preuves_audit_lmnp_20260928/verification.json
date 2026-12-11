@@ -1,0 +1,17 @@
+{
+  "version": "8.60.0",
+  "date_audit": "2026-09-28",
+  "modules_sha256": {
+    "fiscal.py": "362ce684340283e440e29725587fadd719ad2bc37691933d06c883a3857a7d37",
+    "amortissement.py": "627f33fbccee706dcc0d997ba9c1dc186b591fcd36672cca9c537d584a87fee9",
+    "cession.py": "810a797ba6d2da17ad48fb550397b2d2b812e874a0b6b01859c39ce81fa2b543",
+    "liasse.py": "636588452f80b386ff1174c6566170398210ef52d3c79f90b8b322b4544058bd",
+    "immobilisations_web.py": "f89a9d47db86aeff91e24286a6c1dca290b6313b73878af6df59d65e7983b134",
+    "controles.py": "50b08001f7d81adcc4e984c80d93899ebba5d62475917b97787c0d0c1d709544"
+  },
+  "tests_existants": {
+    "commande": ".venv/bin/python -m pytest -q compta_lmnp/tests/test_cession.py compta_lmnp/tests/test_39c_par_bien.py compta_lmnp/tests/test_liasse_robuste.py compta_lmnp/tests/test_reglementation.py",
+    "resultat": "34 passed in 0.56s"
+  },
+  "scenarios_reproduits": 10
+}

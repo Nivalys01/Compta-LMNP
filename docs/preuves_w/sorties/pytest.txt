@@ -1,0 +1,66 @@
+........................................................................ [  4%]
+........................................................................ [  9%]
+........................................................................ [ 14%]
+........................................................................ [ 19%]
+........................................................................ [ 24%]
+........................................................................ [ 28%]
+................sF...................................................... [ 33%]
+........................................................................ [ 38%]
+........................................................................ [ 43%]
+........................................................................ [ 48%]
+........................................................................ [ 52%]
+........................................................................ [ 57%]
+........................................................................ [ 62%]
+........................................................................ [ 67%]
+........................................................................ [ 72%]
+......................................s................................. [ 76%]
+........................................................................ [ 81%]
+........................................................................ [ 86%]
+........................................................................ [ 91%]
+........................................................................ [ 96%]
+.........................................................                [100%]
+=================================== FAILURES ===================================
+__________________________ test_app_port_configurable __________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-UTILISATEUR/pytest-51/test_app_port_configurable0')
+
+    def test_app_port_configurable(tmp_path):
+        """COMPTA_PORT est respecté (repli automatique du lanceur)."""
+        import subprocess
+        import time
+        import urllib.request
+        import ssl
+        import signal
+        # COMPTA_DB : sans elle, ce test démarrait le serveur sur la base RÉELLE
+        # du dépôt (et la créait à la racine si absente).
+        env = dict(os.environ, COMPTA_PORT="5107",
+                   COMPTA_DB=str(tmp_path / "compta.db"),
+                   COMPTA_DB_BAC_A_SABLE=str(tmp_path / "bac_a_sable.db"))
+        p = subprocess.Popen([sys.executable, conftest.source("app.py")],
+                             cwd=HERE, env=env,
+                             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        try:
+            ctx = ssl.create_default_context()
+            ctx.check_hostname = False
+            ctx.verify_mode = ssl.CERT_NONE
+            deadline = time.time() + 15
+            code = None
+            while time.time() < deadline:
+                time.sleep(0.5)
+                for proto in ("https", "http"):
+                    try:
+                        code = urllib.request.urlopen(
+                            f"{proto}://127.0.0.1:5107/saisie",
+                            timeout=2, context=ctx).status
+                        break
+                    except Exception:
+                        continue
+                if code:
+                    break
+>           assert code == 200
+E           assert None == 200
+
+tests/test_lanceur.py:91: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_lanceur.py::test_app_port_configurable - assert None == 200
+1 failed, 1494 passed, 2 skipped in 42.53s
